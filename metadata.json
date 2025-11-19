@@ -1,0 +1,5 @@
+{
+  "name": "Legal Case Visualizer - Land Disputes",
+  "description": "A dashboard visualizing court decisions regarding land disputes, planning projects (PPT), and private property rights based on the provided legal analysis.",
+  "requestFramePermissions": []
+}
